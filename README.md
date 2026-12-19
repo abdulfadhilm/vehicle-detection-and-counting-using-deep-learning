@@ -95,7 +95,7 @@ These are observed sample-run results, not model-accuracy measurements.
 Clone the repository and enter its directory:
 
 ```bash
-git clone https://github.com/abdulfadhil/vehicle-detection-and-counting-using-deep-learning.git
+git clone https://github.com/abdulfadhilm/vehicle-detection-and-counting-using-deep-learning.git
 cd vehicle-detection-and-counting-using-deep-learning
 ```
 
